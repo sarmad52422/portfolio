@@ -9,3 +9,5 @@ Three native horizontal project carousels (4 AI benchmarks, 3 technical engineer
 ## Run and deploy
 
 Run `python3 -m http.server 8000` and visit http://localhost:8000. Static HTML/CSS/JS; no build, external CSS/JS CDN or new Actions jobs. The existing master push / manual GitHub Pages deployment workflow is unchanged. Existing project images are labeled as such, not claimed to be fresh runtime captures.
+
+The headline achievement counters include the owner's self-reported aggregate of approximately 20 additional officially approved tasks and 98+ mean agent steps. The displayed 50% Green solve rate is the rate for the four documented featured benchmarks, not an asserted rate for the additional tasks. No additional task names or case studies are fabricated.
