@@ -1,23 +1,19 @@
-# Sarmad Ali — Engineering Portfolio
+# Sarmad Ali — Selected Work / Vol. 01
 
-Static GitHub Pages portfolio for AI evaluation, scientific computing, mobile and full-stack software engineering. The December 2026 résumé is the source of current experience dates; earlier portfolio projects are retained with conservative descriptions. Protected task source, sealed datasets and grading internals are excluded.
+Cinematic static portfolio. The December 2026 CV is the basis for the current career details. All previous benchmark summaries, career entries, education, technical skills and project descriptions are retained, with separate Eat Me Online and Spicy Chef scenes. The site is an original interpretation of the cinematic editorial approach in the Jason Bergh case study by Serhii Polyvanyi / BL/S; no reference site code, photography or video is reused.
 
-## Run locally
+## Navigation
 
-```sh
-python3 -m http.server 8000
-```
+Scroll, previous/next controls, left/right arrow keys or Page Up/Page Down, and the contents index. Each scene has a direct hash link. Mobile layouts use natural vertical scrolling. The complete content is present in HTML even without JavaScript. Reduced-motion preference and print styles are supported.
 
-Open http://localhost:8000. No build process, dependency install or external JS/CSS CDN is required. Existing project images and portrait are reused.
+## Local preview
+
+Run `python3 -m http.server 8000` at the repository root and open http://localhost:8000. No build or external CSS/JS dependencies.
 
 ## Deploy
 
-The existing manual GitHub Pages workflow is preserved to avoid automatic Actions consumption. Run the existing workflow manually when ready to publish. Do not change Pages settings without authorization.
+GitHub Pages deploys automatically when changes are pushed to master, with manual dispatch also available. Existing workflow preserved.
 
-## Files
+## Content notes
 
-- index.html: semantic content and project case studies
-- portfolio.css: responsive design, dark/light themes and print styles
-- portfolio.js: project filters, persisted theme, print action
-
-Official Green metrics reflect the reported evaluation runs. Reviewer approval and final acceptance are distinguished; development-stage software is labeled. Conceptual SVGs are not measured scientific plots.
+Project images are existing portfolio assets, not new runtime screenshots; typographic covers and scientific diagrams are illustrative. Protected benchmark code, datasets and graders are not published. Reviewer approval and final acceptance are distinct. No payment information is included.
